@@ -1,0 +1,51 @@
+@"
+# -------- Java build artifacts --------
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Packages (artifact) – không commit file release
+*.jar
+*.war
+*.ear
+
+# -------- Maven / Gradle --------
+target/
+.gradle/
+build/
+!.mvn/wrapper/maven-wrapper.jar
+# giữ gradle wrapper và mvn wrapper
+# (đừng thêm gradlew, gradlew.bat, .mvn/wrapper vào ignore)
+
+# -------- IDEs --------
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/private/
+dist/
+nbbuild/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+# -------- Servers (Tomcat/Jetty) & workspace --------
+Servers/
+.metadata/
+
+# -------- OS --------
+.DS_Store
+Thumbs.db
+
+# -------- Secrets / env local --------
+*.env
+"@ | Out-File -Encoding UTF8 .gitignore
